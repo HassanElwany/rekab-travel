@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة سفر الشركات والمؤسسات | ركاب</title>
+    <meta name="description" content="خدمات سفر الشركات B2B من ركاب للسفر والسياحة. حلول متكاملة لإدارة سفر الموظفين، تنظيم المؤتمرات والمعارض بأسعار حصرية.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css?v=2">
+    
+    <style>
+        .corporate-hero {
+            padding-top: 140px;
+            padding-bottom: 80px;
+            background: linear-gradient(rgba(10, 37, 64, 0.8), rgba(10, 37, 64, 0.8)), url('https://images.unsplash.com/photo-1556761175-5973dc0f32d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: white;
+            text-align: center;
+        }
+        .corporate-hero h1 {
+            color: white;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+        }
+        .corporate-hero p {
+            color: var(--text-light);
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .services-detail {
+            padding: var(--space-xl) 0;
+        }
+        .services-detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-detail-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            text-align: center;
+        }
+        .service-detail-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-bottom: 4px solid var(--secondary);
+        }
+        .service-detail-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+        .service-detail-card i {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+        .cta-section {
+            background: var(--bg-off-white);
+            padding: var(--space-xl) 0;
+            text-align: center;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        .btn-phone {
+            background-color: var(--primary);
+            color: white;
+        }
+        .btn-phone:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .btn-email {
+            background-color: #ea4335;
+            color: white;
+        }
+        .btn-email:hover {
+            background-color: #d33828;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="./Logo-REKAB-removebg-preview.png" alt="logo-rekab" /> ركاب <span>للسفر</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#services">خدماتنا</a></li>
+                <li><a href="index.html#packages">الباقات السياحية</a></li>
+                <li><a href="corporate.html" style="color: var(--secondary);">خدمات الشركات B2B</a></li>
+                <li><a href="blogs.html">المدونة</a></li>
+                <li><a href="index.html#reviews">آراء العملاء</a></li>
+            </ul>
+            
+            <a href="https://wa.me/966503563555" target="_blank" class="btn btn-whatsapp hide-mobile">
+                <i class="fa-brands fa-whatsapp"></i> تواصل معنا
+            </a>
+            
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="corporate-hero">
+        <div class="container">
+            <h1>حلول سفر الشركات (B2B)</h1>
+            <p>شريكك الاستراتيجي لإدارة سفر الأعمال بكفاءة واحترافية. نوفر برامج متخصصة تلبي احتياجات أعمالكم بأفضل المعايير.</p>
+        </div>
+    </section>
+
+    <!-- Services Details -->
+    <section class="services-detail">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا المخصصة للشركات</h2>
+                <p>نقدم مجموعة شاملة من الخدمات المصممة خصيصاً لتسهيل وإدارة سفر الشركات والمؤسسات.</p>
+            </div>
+            
+            <div class="services-detail-grid">
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="إدارة حجوزات الطيران والفنادق">
+                    <h3>إدارة حجوزات الطيران والفنادق</h3>
+                    <p>توفير أسعار خاصة وحصرية للشركات مع خيارات مرنة للتعديل والإلغاء، وإدارة كاملة لمسارات الرحلات.</p>
+                </div>
+                
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="تنظيم المعارض والمؤتمرات">
+                    <h3>تنظيم المعارض والمؤتمرات</h3>
+                    <p>تخطيط وتنفيذ شامل لفعاليات الشركات، من حجز القاعات إلى ترتيبات السفر والإقامة لجميع المشاركين.</p>
+                </div>
+                
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="الرحلات التحفيزية للموظفين">
+                    <h3>الرحلات التحفيزية للموظفين</h3>
+                    <p>تصميم برامج سياحية وترفيهية متكاملة لمكافأة الموظفين المتميزين وتعزيز الولاء والانتماء للشركة.</p>
+                </div>
+                
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="تقارير وإدارة ميزانية السفر">
+                    <h3>تقارير وإدارة ميزانية السفر</h3>
+                    <p>تقديم تقارير دورية مفصلة عن نفقات السفر لمساعدتكم في الرقابة المالية وإدارة ميزانية الشركة بكفاءة.</p>
+                </div>
+                
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="خدمات النقل والاستقبال">
+                    <h3>خدمات النقل والاستقبال VIP</h3>
+                    <p>توفير سيارات فاخرة مع سائقين محترفين لاستقبال ضيوف الشركة وكبار الشخصيات من وإلى المطار.</p>
+                </div>
+                
+                <div class="service-detail-card">
+                    <img src="https://images.unsplash.com/photo-1554774853-719586f82d77?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="مدير حساب مخصص">
+                    <h3>مدير حساب مخصص 24/7</h3>
+                    <p>تخصيص مدير حساب لتلبية جميع متطلباتكم والتعامل مع حالات الطوارئ والتغييرات المفاجئة على مدار الساعة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>هل أنتم مستعدون لتطوير تجربة سفر أعمالكم؟</h2>
+            <p>تواصل مع فريق مبيعات الشركات الآن للحصول على عرض سعر مخصص يلبي احتياجات مؤسستكم.</p>
+            
+            <div class="cta-buttons">
+                <a href="https://wa.me/966503563555?text=مرحباً، أود الاستفسار عن خدمات سفر الشركات B2B" target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب
+                </a>
+                <a href="tel:+966503563555" class="btn btn-phone">
+                    <i class="fa-solid fa-phone"></i> اتصل بنا 0503563555
+                </a>
+                <a href="mailto:Info@rekabtravel.com?subject=استفسار عن خدمات الشركات B2B" class="btn btn-email">
+                    <i class="fa-solid fa-envelope"></i> راسلنا عبر البريد
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>ركاب للسفر والسياحة</h3>
+                    <p>وكالتك الموثوقة لتجارب سفر فريدة، نقدم خدمات النقل والسفر المبتكرة برؤية عصرية.</p>
+                    <div class="social-links">
+                        <a href="https://x.com/rekabtrave"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/rekabtravel/"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@rekabtravel"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://snapchat.com/t/YA18vElP"><i class="fa-brands fa-snapchat"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط هامة</h3>
+                    <ul>
+                        <li><a href="index.html#home">الرئيسية</a></li>
+                        <li><a href="index.html#services">الخدمات</a></li>
+                        <li><a href="index.html#packages">البرامج السياحية</a></li>
+                        <li><a href="corporate.html">خدمات الشركات B2B</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i> 0503563555</li>
+                        <li><i class="fa-solid fa-phone"></i> 0509463555</li>
+                        <li><i class="fa-solid fa-envelope"></i> Info@rekabtravel.com</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> 966503563555+</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة لوكالة ركاب للسفر والسياحة &copy; 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966503563555" target="_blank" class="floating-whatsapp" title="تواصل معنا عبر واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
