@@ -7,6 +7,7 @@ base_html = """<!DOCTYPE html>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>__TITLE__</title>
     <meta name="description" content="__META__">
+    <link rel="icon" type="image/png" href="./Logo-REKAB-removebg-preview.png">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,14 +41,19 @@ base_html = """<!DOCTYPE html>
                 <img src="./Logo-REKAB-removebg-preview.png" alt="rekab-logo" /> ركاب <span>للسفر</span>
             </a>
             <ul class="nav-links">
-                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#home">الرئيسية</a></li>
                 <li><a href="index.html#services">خدماتنا</a></li>
                 <li><a href="index.html#packages">الباقات السياحية</a></li>
                 <li><a href="corporate.html">خدمات الشركات B2B</a></li>
+                <li><a href="blogs.html">المدونة</a></li>
+                <li><a href="index.html#reviews">آراء العملاء</a></li>
             </ul>
             <a href="https://wa.me/966503563555" target="_blank" class="btn btn-whatsapp hide-mobile">
                 <i class="fa-brands fa-whatsapp"></i> تواصل معنا
             </a>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
         </div>
     </nav>
 
@@ -83,6 +89,9 @@ base_html = """<!DOCTYPE html>
     <a href="https://wa.me/966503563555" target="_blank" class="floating-whatsapp" title="تواصل معنا عبر واتساب">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
+
+    <!-- Custom JS -->
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>
 """

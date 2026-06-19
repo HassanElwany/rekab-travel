@@ -1,0 +1,15 @@
+{
+  "name": "rekab-travel",
+  "version": "1.0.0",
+  "description": "ركاب للسفر والسياحة - وكالة سفر في الرياض",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "python3 generate_pages.py && vite build",
+    "preview": "vite preview",
+    "generate": "python3 generate_pages.py"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
